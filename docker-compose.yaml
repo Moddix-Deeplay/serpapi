@@ -1,0 +1,8 @@
+services:
+  lib:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - .:/app
+    # command: tail -f /dev/null

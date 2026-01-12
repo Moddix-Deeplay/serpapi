@@ -1,0 +1,21 @@
+# Игнорируем файлы Docker
+Dockerfile          export-ignore
+docker-compose.yaml export-ignore
+.dockerignore       export-ignore
+Makefile            export-ignore
+
+# Игнорируем настройки IDE
+.idea/              export-ignore
+.vscode/            export-ignore
+.devcontainer/      export-ignore
+
+# Игнорируем тесты (пользователю библиотеки они не нужны)
+tests/              export-ignore
+phpunit.xml         export-ignore
+
+# Игнорируем git файлы
+.gitattributes      export-ignore
+.gitignore          export-ignore
+
+# Игнорируем GitHub специфику (шаблоны issues, CI)
+.github/            export-ignore
